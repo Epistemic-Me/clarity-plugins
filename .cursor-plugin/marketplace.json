@@ -1,0 +1,26 @@
+{
+  "name": "heyclarity",
+  "owner": {
+    "name": "Epistemic Me",
+    "url": "https://heyclarity.dev"
+  },
+  "plugins": [
+    {
+      "name": "clarity-align",
+      "displayName": "Clarity Align",
+      "source": "./plugins/clarity-align",
+      "version": "1.0.1",
+      "description": "Review what your coding tool did, then publish only what you approve in Clarity Align.",
+      "homepage": "https://align.heyclarity.dev",
+      "repository": "https://github.com/Epistemic-Me/clarity-plugins",
+      "license": "MIT",
+      "keywords": [
+        "clarity-align",
+        "mcp",
+        "review",
+        "approval",
+        "artifacts"
+      ]
+    }
+  ]
+}

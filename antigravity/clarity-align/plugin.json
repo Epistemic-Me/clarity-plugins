@@ -1,0 +1,18 @@
+{
+  "name": "clarity-align",
+  "displayName": "Clarity",
+  "version": "1.0.1",
+  "description": "Review what your coding tool did, then publish only what you approve in Clarity Align.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my Clarity Align identity and list my recent artifacts",
+    "Read my Clarity Align inbox and summarize pending comments or asks",
+    "Draft a Clarity Align artifact from my current work and wait for approval before publishing"
+  ],
+  "author": {
+    "name": "Epistemic Me",
+    "url": "https://heyclarity.dev"
+  },
+  "homepage": "https://align.heyclarity.dev",
+  "repository": "https://github.com/Epistemic-Me/clarity-plugins"
+}

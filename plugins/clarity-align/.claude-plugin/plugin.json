@@ -1,0 +1,21 @@
+{
+  "name": "clarity-align",
+  "version": "1.0.1",
+  "description": "Review what your coding tool did, then publish only what you approve in Clarity Align.",
+  "author": {
+    "name": "Epistemic Me",
+    "url": "https://heyclarity.dev"
+  },
+  "homepage": "https://align.heyclarity.dev",
+  "repository": "https://github.com/Epistemic-Me/clarity-plugins",
+  "license": "MIT",
+  "keywords": [
+    "clarity-align",
+    "mcp",
+    "review",
+    "approval",
+    "artifacts"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

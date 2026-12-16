@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clarity-align": {
+      "type": "http",
+      "url": "https://align.heyclarity.dev/mcp"
+    }
+  }
+}

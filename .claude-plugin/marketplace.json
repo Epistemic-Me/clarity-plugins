@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "heyclarity",
+  "owner": {
+    "name": "Epistemic Me",
+    "url": "https://heyclarity.dev"
+  },
+  "plugins": [
+    {
+      "name": "clarity-align",
+      "source": "./plugins/clarity-align",
+      "description": "Review what your coding tool did, then publish only what you approve in Clarity Align.",
+      "version": "1.0.1",
+      "author": {
+        "name": "Epistemic Me",
+        "url": "https://heyclarity.dev"
+      },
+      "homepage": "https://align.heyclarity.dev",
+      "repository": "https://github.com/Epistemic-Me/clarity-plugins",
+      "license": "MIT",
+      "keywords": [
+        "clarity-align",
+        "mcp",
+        "review",
+        "approval",
+        "artifacts"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

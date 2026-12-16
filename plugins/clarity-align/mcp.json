@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "clarity-align": {
+      "type": "streamable-http",
+      "url": "https://align.heyclarity.dev/mcp"
+    }
+  }
+}

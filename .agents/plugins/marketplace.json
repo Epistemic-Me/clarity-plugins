@@ -1,0 +1,20 @@
+{
+  "name": "heyclarity",
+  "interface": {
+    "displayName": "Clarity Plugins"
+  },
+  "plugins": [
+    {
+      "name": "clarity-align",
+      "source": {
+        "source": "local",
+        "path": "./plugins/clarity-align"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
