@@ -1,6 +1,6 @@
 {
-  "name": "clarity-align",
-  "version": "1.0.2",
+  "name": "clarity",
+  "version": "1.0.0",
   "description": "Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://heyclarity.dev/privacy",
@@ -12,7 +12,7 @@
   "repository": "https://github.com/Epistemic-Me/clarity-plugins",
   "license": "MIT",
   "keywords": [
-    "clarity-align",
+    "clarity",
     "mcp",
     "review",
     "approval",

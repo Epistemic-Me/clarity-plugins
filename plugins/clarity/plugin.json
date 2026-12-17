@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "clarity-align",
-  "version": "1.0.2",
+  "name": "clarity",
+  "version": "1.0.0",
   "description": "Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.",
   "author": {
     "name": "Epistemic Me",
@@ -11,7 +11,7 @@
   "repository": "https://github.com/Epistemic-Me/clarity-plugins",
   "license": "MIT",
   "keywords": [
-    "clarity-align",
+    "clarity",
     "mcp",
     "review",
     "approval",
@@ -22,7 +22,7 @@
       "mcp": "./mcp.json",
       "requires_local_executor": false,
       "interface": {
-        "displayName": "Clarity Align",
+        "displayName": "Clarity",
         "shortDescription": "Compound context and judgment with custom benchmarks to keep agents aligned",
         "longDescription": "Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows. Connects directly over Streamable HTTP MCP (https://align.heyclarity.dev/mcp) with OAuth 2.1 + PKCE S256.",
         "developerName": "Epistemic Me",
@@ -32,7 +32,7 @@
           "Write"
         ],
         "defaultPrompt": [
-          "Call align_whoami and list my recent Clarity Align artifacts"
+          "Call align_whoami and list my recent Clarity artifacts"
         ],
         "brandColor": "#4C7636"
       }

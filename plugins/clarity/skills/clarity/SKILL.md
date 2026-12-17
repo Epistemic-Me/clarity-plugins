@@ -1,9 +1,9 @@
 ---
-name: clarity-align
-description: Connect to Clarity Align over remote Streamable HTTP MCP, review artifacts, draft comments in chat, and publish only approved edits.
+name: clarity
+description: Connect to Clarity over remote Streamable HTTP MCP, review artifacts, draft comments in chat, and publish only approved edits.
 ---
 
-# Clarity Align
+# Clarity
 
 Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.
 
@@ -15,7 +15,7 @@ Keep your agents aligned by compounding your context and judgment so every agent
 
 ## First-time verification
 
-1. Confirm the remote MCP server `clarity-align` points to `https://align.heyclarity.dev/mcp`.
+1. Confirm the remote MCP server `clarity` points to `https://align.heyclarity.dev/mcp`.
 2. Complete the browser OAuth sign-in prompt if your coding tool asks you to sign in.
 3. Call `align_whoami` and confirm the signed-in account before reading or editing artifacts.
 

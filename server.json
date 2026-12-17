@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "dev.heyclarity/align",
-  "title": "Clarity Align",
+  "name": "dev.heyclarity/clarity",
+  "title": "Clarity",
   "description": "Keep agents aligned by compounding context, judgment, and custom subjective benchmarks.",
-  "version": "1.0.2",
+  "version": "1.0.0",
   "websiteUrl": "https://align.heyclarity.dev",
   "repository": {
     "url": "https://github.com/Epistemic-Me/clarity-plugins",
     "source": "github",
-    "subfolder": "plugins/clarity-align"
+    "subfolder": "plugins/clarity"
   },
   "remotes": [
     {

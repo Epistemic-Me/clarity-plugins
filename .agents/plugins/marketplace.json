@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "clarity-align",
+      "name": "clarity",
       "source": {
         "source": "local",
-        "path": "./plugins/clarity-align"
+        "path": "./plugins/clarity"
       },
       "policy": {
         "installation": "AVAILABLE",

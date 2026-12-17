@@ -1,13 +1,13 @@
 {
-  "name": "clarity-align",
+  "name": "clarity",
   "displayName": "Clarity",
-  "version": "1.0.2",
+  "version": "1.0.0",
   "description": "Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Check my Clarity Align identity and list my recent artifacts",
-    "Read my Clarity Align inbox and summarize pending comments or asks",
-    "Draft a Clarity Align artifact from my current work and wait for approval before publishing"
+    "Check my Clarity identity and list my recent artifacts",
+    "Read my Clarity inbox and summarize pending comments or asks",
+    "Draft a Clarity artifact from my current work and wait for approval before publishing"
   ],
   "author": {
     "name": "Epistemic Me",
