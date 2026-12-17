@@ -1,6 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "heyclarity",
+  "description": "Official Clarity Align plugins for connecting AI coding tools to Clarity Align over Streamable HTTP MCP.",
   "owner": {
     "name": "Epistemic Me",
     "url": "https://heyclarity.dev"

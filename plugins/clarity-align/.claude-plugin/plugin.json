@@ -2,6 +2,8 @@
   "name": "clarity-align",
   "version": "1.0.1",
   "description": "Review what your coding tool did, then publish only what you approve in Clarity Align.",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://heyclarity.dev/privacy",
   "author": {
     "name": "Epistemic Me",
     "url": "https://heyclarity.dev"
