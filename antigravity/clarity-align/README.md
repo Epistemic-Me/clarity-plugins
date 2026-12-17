@@ -2,6 +2,8 @@
 
 Native Antigravity plugin bundle for **Clarity Align** ([align.heyclarity.dev](https://align.heyclarity.dev)).
 
+Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.
+
 ## Install
 
 Copy this directory (`antigravity/clarity-align/`) into your Antigravity plugins folder:

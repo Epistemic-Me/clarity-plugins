@@ -4,8 +4,8 @@ import { existsSync, readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const pluginRoot = join(dirname(fileURLToPath(import.meta.url)), '..')
-const repoRoot = join(pluginRoot, '..', '..')
+const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..')
+const pluginRoot = join(repoRoot, 'plugins', 'clarity-align')
 const ALIGN_MCP_URL = 'https://align.heyclarity.dev/mcp'
 
 function readJson(filePath) {

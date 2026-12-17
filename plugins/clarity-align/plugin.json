@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clarity-align",
-  "version": "1.0.1",
-  "description": "Review what your coding tool did, then publish only what you approve in Clarity Align.",
+  "version": "1.0.2",
+  "description": "Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.",
   "author": {
     "name": "Epistemic Me",
     "url": "https://heyclarity.dev"
@@ -23,8 +23,8 @@
       "requires_local_executor": false,
       "interface": {
         "displayName": "Clarity Align",
-        "shortDescription": "Review coding-tool artifacts and publish only what you approve",
-        "longDescription": "Connect to Clarity Align over remote Streamable HTTP MCP (https://align.heyclarity.dev/mcp) with OAuth 2.1 + PKCE S256. Zero local runtime install required across macOS, Windows PowerShell/WSL, and Linux.",
+        "shortDescription": "Compound context and judgment with custom benchmarks to keep agents aligned",
+        "longDescription": "Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows. Connects directly over Streamable HTTP MCP (https://align.heyclarity.dev/mcp) with OAuth 2.1 + PKCE S256.",
         "developerName": "Epistemic Me",
         "category": "Productivity",
         "capabilities": [

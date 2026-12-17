@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "heyclarity",
-  "description": "Official Clarity Align plugins for connecting AI coding tools to Clarity Align over Streamable HTTP MCP.",
+  "description": "Keep your agents aligned by compounding context, judgment, and subjective benchmarks tailored to your AI workflows.",
   "owner": {
     "name": "Epistemic Me",
     "url": "https://heyclarity.dev"
@@ -10,8 +10,8 @@
     {
       "name": "clarity-align",
       "source": "./plugins/clarity-align",
-      "description": "Review what your coding tool did, then publish only what you approve in Clarity Align.",
-      "version": "1.0.1",
+      "description": "Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.",
+      "version": "1.0.2",
       "author": {
         "name": "Epistemic Me",
         "url": "https://heyclarity.dev"

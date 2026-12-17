@@ -2,6 +2,8 @@
 
 Official public plugins for **Clarity Align** ([align.heyclarity.dev](https://align.heyclarity.dev)) across **Claude Code**, **Cursor**, **OpenAI Codex**, **VS Code / GitHub Copilot**, and **Grok CLI**.
 
+Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.
+
 All clients connect directly to the hosted Streamable HTTP MCP server (`https://align.heyclarity.dev/mcp`) using OAuth 2.1 with PKCE S256. No local Python, `uvx`, Node runtime, or static token is required on macOS, Windows (PowerShell / WSL), or Linux.
 
 ## Direct Installation

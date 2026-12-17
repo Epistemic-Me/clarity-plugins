@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.heyclarity/align",
   "title": "Clarity Align",
-  "description": "Review coding-tool artifacts and publish only what you approve in Clarity Align.",
-  "version": "1.0.1",
+  "description": "Keep agents aligned by compounding context, judgment, and custom subjective benchmarks.",
+  "version": "1.0.2",
   "websiteUrl": "https://align.heyclarity.dev",
   "repository": {
     "url": "https://github.com/Epistemic-Me/clarity-plugins",

@@ -2,6 +2,8 @@
 
 Single-source plugin bundle for Clarity Align across **OpenAI Codex**, **Claude Code**, **Cursor**, **VS Code / GitHub Copilot**, and **Grok CLI**.
 
+Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.
+
 All manifests point to the same remote Streamable HTTP MCP server (`https://align.heyclarity.dev/mcp`) with OAuth 2.1 + PKCE S256. No local Python, `uvx`, or static token is required on macOS, Windows (PowerShell / WSL), or Linux.
 
 ## Quick install

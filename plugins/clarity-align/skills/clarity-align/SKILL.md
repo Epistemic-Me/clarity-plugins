@@ -5,7 +5,7 @@ description: Connect to Clarity Align over remote Streamable HTTP MCP, review ar
 
 # Clarity Align
 
-Review what your coding tool did, then publish only what you approve in Clarity Align.
+Keep your agents aligned by compounding your context and judgment so every agent run makes the next one better toward your goals. Baseline and improve with subjective benchmarks tailored to your AI workflows.
 
 ## Remote MCP connection
 
