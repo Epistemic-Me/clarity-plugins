@@ -180,6 +180,8 @@ test('interview SKILL.md (CLA-3517) enforces ranked max-5 goal/risk flow, propos
   assert.match(skill, /\brisk\b/i)
   assert.ok(skill.includes('approval_state: "proposed"'))
   assert.ok(skill.includes('pending_approval'))
+  assert.ok(skill.includes('clarity_index_measured'))
+  assert.ok(skill.includes('submissions'))
   assert.match(skill, /never approve or activate/i)
   assert.match(skill, /second time|subsequent runs/i)
   assert.match(skill, /person_only/i)

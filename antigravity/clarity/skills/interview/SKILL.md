@@ -16,10 +16,10 @@ Interview the signed-in person to fill the highest-leverage gaps in their Clarit
 
 ### 1. Read ranked self-model gaps
 
-1. Call `harness_get_interview_gaps` with `limit: 5` (optionally pass `profile_id` or `weakest_measure` if known from the current Clarity Index reading).
-2. Inspect `questions`, `remaining_gap_count`, and `skipped_count`.
+1. Call `harness_get_interview_gaps` with `limit: 5` (optionally pass `profile_id` to scope Clarity Index corrections to a specific profile, or `weakest_measure` if known from local Clarity Index telemetry).
+2. Inspect `questions`, `profile_id`, `clarity_index_measured`, `remaining_gap_count`, and `skipped_count`.
 3. If `questions` is empty, tell the person their current interview gaps are covered and stop.
-4. If the tool returns `409 self_model_not_linked`, `403 person_only`, or `502 clarity_api_unavailable`, report the exact reason and stop — never fabricate questions or invent beliefs.
+4. If the tool returns `409 self_model_not_linked`, `403 person_only`, `404 profile_not_found`, or `502 clarity_api_unavailable`, report the exact reason and stop — never fabricate questions or invent beliefs.
 
 ### 2. Ask at most 5 questions, naming the goal and risk
 
@@ -34,9 +34,9 @@ Interview the signed-in person to fill the highest-leverage gaps in their Clarit
 ### 3. Record answers as proposed beliefs only
 
 1. Submit only the questions the person actually answered (1 to 5 items) via `harness_record_interview_answers`:
-   - Pass `question_id`, `prompt`, `answer`, `goal`, `risk`, and `observation_context_id` for each answered item.
-   - Include a stable `session_id` for the run so retries stay idempotent.
-2. Confirm the response carries `approval_state: "proposed"` and `proposal_status: "pending_approval"`.
+   - Pass `question_id`, `prompt`, `answer` (up to 7,000 chars), `goal`, `risk`, and `observation_context_id` for each answered item.
+   - Include a stable `session_id` for the run so retries stay idempotent. Answers spanning multiple observation contexts are grouped and submitted per distinct `observation_context_id`.
+2. Confirm the response carries `approval_state: "proposed"`, `proposal_status: "pending_approval"`, and per-context `submissions`.
 3. Report the submitted count and tell the person to review and approve or edit their proposed beliefs in **My Self**.
 4. **Never approve or activate beliefs automatically.** Nothing becomes active in the self-model until the person explicitly reviews and approves it.
 
