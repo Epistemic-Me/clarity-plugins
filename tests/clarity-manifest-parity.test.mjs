@@ -156,7 +156,47 @@ test('Antigravity plugin bundle matches version, remote URL, transparent SVG log
   const sharedSkill = readFileSync(join(pluginRoot, 'skills', 'clarity', 'SKILL.md'), 'utf8')
   assert.equal(agSkill, sharedSkill)
 
+  const agInterviewSkill = readFileSync(join(antigravityRoot, 'skills', 'interview', 'SKILL.md'), 'utf8')
+  const sharedInterviewSkill = readFileSync(join(pluginRoot, 'skills', 'interview', 'SKILL.md'), 'utf8')
+  assert.equal(agInterviewSkill, sharedInterviewSkill)
+
   const agRules = readFileSync(join(antigravityRoot, 'rules', 'AGENTS.md'), 'utf8')
   assert.ok(agRules.trim().length > 0)
   assert.equal(/^---\r?\n/.test(agRules), false)
+})
+
+test('interview SKILL.md (CLA-3517) enforces ranked max-5 goal/risk flow, proposed-only writes, second-run skipping, and README coverage', () => {
+  const interviewPath = join(pluginRoot, 'skills', 'interview', 'SKILL.md')
+  assert.ok(existsSync(interviewPath), `Missing file: ${interviewPath}`)
+  const skill = readFileSync(interviewPath, 'utf8')
+
+  assert.match(skill, /^---\r?\nname: interview\r?\ndescription: .+\r?\n---/m)
+  assert.ok(skill.includes('harness_get_interview_gaps'))
+  assert.ok(skill.includes('harness_record_interview_answers'))
+  assert.ok(skill.includes('clarity interview gaps'))
+  assert.ok(skill.includes('clarity interview answer'))
+  assert.match(skill, /at most 5 questions/i)
+  assert.match(skill, /\bgoal\b/i)
+  assert.match(skill, /\brisk\b/i)
+  assert.ok(skill.includes('approval_state: "proposed"'))
+  assert.ok(skill.includes('pending_approval'))
+  assert.ok(skill.includes('clarity_index_measured'))
+  assert.ok(skill.includes('submissions'))
+  assert.match(skill, /never approve or activate/i)
+  assert.match(skill, /second time|subsequent runs/i)
+  assert.match(skill, /person_only/i)
+  assert.ok(skill.includes('Kenji'))
+  assert.ok(skill.includes('Mira'))
+  assert.doesNotMatch(skill, /--default-index|pip install|\buvx\b/i)
+
+  const pluginReadme = readFileSync(join(pluginRoot, 'README.md'), 'utf8')
+  const agReadme = readFileSync(join(repoRoot, 'antigravity', 'clarity', 'README.md'), 'utf8')
+  const rootReadme = readFileSync(join(repoRoot, 'README.md'), 'utf8')
+  for (const [label, text] of [
+    ['plugins/clarity/README.md', pluginReadme],
+    ['antigravity/clarity/README.md', agReadme],
+    ['README.md', rootReadme],
+  ]) {
+    assert.ok(text.includes('skills/interview/SKILL.md'), `${label} must document skills/interview/SKILL.md`)
+  }
 })
