@@ -27,7 +27,7 @@ Then run `/mcp` in Claude Code to complete browser OAuth sign-in.
 
 ### Google Antigravity
 
-Copy `antigravity/clarity/` into your Antigravity plugins directory (`plugin.json`, `assets/logo.svg`, `mcp_config.json`, `skills/clarity/SKILL.md`, `rules/AGENTS.md`):
+Copy `antigravity/clarity/` into your Antigravity plugins directory (`plugin.json`, `assets/logo.svg`, `mcp_config.json`, `skills/clarity/SKILL.md`, `skills/interview/SKILL.md`, `rules/AGENTS.md`):
 
 ```sh
 git clone https://github.com/Epistemic-Me/clarity-plugins /tmp/clarity-plugins
@@ -60,7 +60,7 @@ Or install from the repository plugin catalog at `.agents/plugins/marketplace.js
 
 ## Repository Contents
 
-- `plugins/clarity/` — shared Clarity manifests, remote MCP configs, and `SKILL.md` ([plugin README](./plugins/clarity/README.md))
+- `plugins/clarity/` — shared Clarity manifests, remote MCP configs, and skills (`skills/clarity/SKILL.md`, `skills/interview/SKILL.md` for `/cl:interview`) ([plugin README](./plugins/clarity/README.md))
 - `antigravity/clarity/` — Google Antigravity plugin bundle (`plugin.json`, `mcp_config.json`, `assets/logo.svg`, `skills/`, `rules/AGENTS.md`)
 - `.claude-plugin/marketplace.json` — Claude Code marketplace catalog
 - `.cursor-plugin/marketplace.json` — Cursor marketplace catalog
