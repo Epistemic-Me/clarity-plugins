@@ -11,7 +11,7 @@ All manifests point to the same remote Streamable HTTP MCP server (`https://alig
 - **Claude Code (plugin marketplace):** `/plugin marketplace add Epistemic-Me/clarity-plugins` then `/plugin install clarity@heyclarity`
 - **Claude Code (direct MCP):** `claude mcp add --transport http --scope user clarity https://align.heyclarity.dev/mcp` (then run `/mcp` to sign in)
 - **OpenAI Codex:** `codex mcp add clarity --url https://align.heyclarity.dev/mcp` then `codex mcp login clarity`
-- **Google Antigravity:** Copy `antigravity/clarity/` from `Epistemic-Me/clarity-plugins` into `~/.gemini/config/plugins/clarity` (`plugin.json`, `mcp_config.json`, `assets/logo.svg`, `skills/clarity/SKILL.md`, `skills/interview/SKILL.md`, `rules/AGENTS.md`)
+- **Google Antigravity:** Copy `antigravity/clarity/` from `Epistemic-Me/clarity-plugins` into `~/.gemini/config/plugins/clarity` (`plugin.json`, `mcp_config.json`, `assets/logo.svg`, `skills/clarity/SKILL.md`, `rules/AGENTS.md`)
 - **Cursor (one-click deeplink):** `cursor://anysphere.cursor-deeplink/mcp/install?name=clarity&config=eyJ1cmwiOiJodHRwczovL2FsaWduLmhleWNsYXJpdHkuZGV2L21jcCJ9`
 - **VS Code / GitHub Copilot (one-click link):** `https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522clarity%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Falign.heyclarity.dev%252Fmcp%2522%257D`
 - **Grok CLI:** `grok mcp add --transport http clarity https://align.heyclarity.dev/mcp`
@@ -23,5 +23,4 @@ All manifests point to the same remote Streamable HTTP MCP server (`https://alig
 - `plugin.json` — Agent Plugins 1.0 + OpenAI Codex manifest
 - `.claude-plugin/plugin.json` — Claude Code plugin manifest
 - `.cursor-plugin/plugin.json` — Cursor Plugin Marketplace manifest
-- `skills/clarity/SKILL.md` — shared cross-agent Clarity workflow skill
-- `skills/interview/SKILL.md` — `/cl:interview` skill (reads Clarity Index-ranked self-model gaps via `harness_get_interview_gaps`, asks at most 5 goal/risk-named questions per run, and proposes answers via `harness_record_interview_answers` without auto-approving)
+- `skills/clarity/SKILL.md` — shared cross-agent skill

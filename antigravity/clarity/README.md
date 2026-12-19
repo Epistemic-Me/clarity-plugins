@@ -21,5 +21,4 @@ Then connect the `clarity` MCP server (`https://align.heyclarity.dev/mcp`) via O
 - `assets/logo.svg` — square Clarity star mark (`#5b785e`, transparent background, 10% margin)
 - `mcp_config.json` — remote Streamable HTTP MCP connection to `https://align.heyclarity.dev/mcp`
 - `skills/clarity/SKILL.md` — Clarity workflow skill
-- `skills/interview/SKILL.md` — `/cl:interview` self-model gap interview skill (max 5 goal/risk-named questions per run, proposed beliefs only)
 - `rules/AGENTS.md` — approval-first publishing and secret-hygiene rules
