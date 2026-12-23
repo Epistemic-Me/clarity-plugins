@@ -10,20 +10,24 @@ All clients connect directly to the hosted Streamable HTTP MCP server (`https://
 
 ### Claude Code
 
-Add the plugin marketplace and install `clarity`:
+Choose **one** option below (running both creates duplicate `clarity` MCP entries):
+
+- **Option 1 — Plugin marketplace (recommended):**
 
 ```sh
 /plugin marketplace add Epistemic-Me/clarity-plugins
 /plugin install clarity@heyclarity
 ```
 
-Or register the remote MCP server directly:
+Then run `/mcp` (or `claude mcp login plugin:clarity:clarity`) to complete browser OAuth sign-in.
+
+- **Option 2 — Direct remote MCP:**
 
 ```sh
 claude mcp add --transport http --scope user clarity https://align.heyclarity.dev/mcp
 ```
 
-Then run `/mcp` in Claude Code to complete browser OAuth sign-in.
+Then run `/mcp` (or `claude mcp login clarity`) to complete browser OAuth sign-in.
 
 ### Google Antigravity
 
@@ -36,17 +40,20 @@ cp -R /tmp/clarity-plugins/antigravity/clarity ~/.gemini/config/plugins/clarity
 rm -rf /tmp/clarity-plugins
 ```
 
-### Cursor
+### Cursor / Grok Build
 
 - **One-click deeplink:** `cursor://anysphere.cursor-deeplink/mcp/install?name=clarity&config=eyJ1cmwiOiJodHRwczovL2FsaWduLmhleWNsYXJpdHkuZGV2L21jcCJ9`
 - **Plugin catalog:** `.cursor-plugin/marketplace.json` -> `./plugins/clarity`
+
+*(As of Dec 2026, Homebrew's `cursor` cask installs `Grok Build.app` (`grok-build-app`), which registers the `cursor://` scheme.)*
 
 ### OpenAI Codex
 
 ```sh
 codex mcp add clarity --url https://align.heyclarity.dev/mcp
-codex mcp login clarity
 ```
+
+On macOS Codex CLI `>= 0.179`, `codex mcp add` starts browser OAuth automatically. Run `codex mcp login clarity` on older versions, headless/Linux environments, or to re-authenticate.
 
 Or install from the repository plugin catalog at `.agents/plugins/marketplace.json` (`./plugins/clarity`).
 
